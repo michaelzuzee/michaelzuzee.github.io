@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Research"
+excerpt: "Publications and ongoing research on labour markets, informality, enterprise productivity and poverty in sub-Saharan Africa."
 permalink: /publications/
 author_profile: true
 ---
@@ -44,6 +45,10 @@ Economic Research Southern Africa (ERSA) Working Paper (in preparation).
 *Informality, Labour Market Dynamics and Poverty in Zimbabwe*.
 
 Stellenbosch University, 2023–2026. Thesis defended on 22 October 2026. Supervisors: Dr Eldridge Moses and Dr Kholekile Malindi.
+
+## Research collaboration and replication
+
+I welcome collaboration on applied development economics and empirical research using household, labour-force and enterprise surveys. For enquiries about working papers or the availability of replication materials, [contact me](mailto:michaelzuzee@gmail.com).
 
 ## Research interests
 
