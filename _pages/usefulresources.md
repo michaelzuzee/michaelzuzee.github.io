@@ -22,6 +22,7 @@ A curated collection of learning materials, data sources and research tools for 
 
 ## Stata programming and data analysis
 
+- [dofile](https://github.com/jeffzyliu/dofile) — an open-source tool for running Stata-syntax `.do` files without a Stata licence, through a browser, command line or MCP server. It is currently in alpha and emulates Stata 14, so supported commands are limited.
 - [The Stata Guide](https://medium.com/the-stata-guide/welcome-to-the-stata-guide-12adf81ec3d) — Asjad Naqvi's guides to programming, automation and visualization.
 - [Fernando Rios-Avila](https://friosavila.github.io) — Stata programming, visualization and econometric packages.
 - [Stata documentation](https://www.stata.com/manuals/) — official reference manuals.
